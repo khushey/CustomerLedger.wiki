@@ -1,4 +1,4 @@
-#### Customer Ledger
+#### Explanation of Code
 
 ###### The customer ledger report created displays all the transactions of a specific customer, in addition to their outstanding balance. The bottom of the report provides debit, credit and balance totals. 
 
